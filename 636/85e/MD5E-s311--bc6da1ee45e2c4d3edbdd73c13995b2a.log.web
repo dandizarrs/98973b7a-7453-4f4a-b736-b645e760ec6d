@@ -1,0 +1,6 @@
+1754521385s 1 https://dandiarchive.s3.amazonaws.com/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/acquisition/TwoPhotonSeries/starting_time/.zarray?versionId=gNHNkltoJCI8XSWCHlQsHe4XYP7Q5Uwp
+1754521385s 1 https://api.dandiarchive.org/api/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/files?prefix=acquisition%2FTwoPhotonSeries%2Fstarting_time%2F.zarray&download=true
+1754521385s 1 https://dandiarchive.s3.amazonaws.com/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/general/optophysiology/ImagingPlane/Channel%200/emission_lambda/.zarray?versionId=L5Y18aFEWHOJDhG3jMbwFhLUhj6vJ8gY
+1754521385s 1 https://api.dandiarchive.org/api/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/files?prefix=general%2Foptophysiology%2FImagingPlane%2FChannel+0%2Femission_lambda%2F.zarray&download=true
+1754521385s 1 https://dandiarchive.s3.amazonaws.com/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/general/optophysiology/ImagingPlane/excitation_lambda/.zarray?versionId=LqvGSILI8jS1Ru7nBWqLQdk89hOcs071
+1754521385s 1 https://api.dandiarchive.org/api/zarr/98973b7a-7453-4f4a-b736-b645e760ec6d/files?prefix=general%2Foptophysiology%2FImagingPlane%2Fexcitation_lambda%2F.zarray&download=true
